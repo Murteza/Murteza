@@ -6,7 +6,7 @@
 ## Introduction
 ```Name : Muzakki Murteza```
 
-```Country : Indonesian```
+```Country : Canada```
 
 ## Information
 <p align="center">
