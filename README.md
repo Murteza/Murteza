@@ -6,7 +6,7 @@
 ## Introduction
 ```Name : Muzakki Murteza```
 
-```Age : 16 Y.o```
+```Age : 18```
 
 ```Country : Indonesian```
 
